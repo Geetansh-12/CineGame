@@ -16,7 +16,6 @@ class TvShowAdapter(
     private val shows: List<TvShow>,
     private val onItemClick: (TvShow) -> Unit
 ) : RecyclerView.Adapter<TvShowAdapter.ShowViewHolder>() {
-
     class ShowViewHolder(view: View) : RecyclerView.ViewHolder(view) {
         val imgPoster: ImageView = view.findViewById(R.id.imgPoster)
         val tvTitle: TextView = view.findViewById(R.id.tvTitle)

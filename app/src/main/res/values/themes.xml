@@ -6,4 +6,6 @@
     </style>
 
     <style name="Theme.CineGame" parent="Base.Theme.CineGame" />
+    <style name="NavDrawerTextStyle" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">18sp</item> <item name="android:textStyle">bold</item> <item name="android:fontFamily">sans-serif-medium</item> </style>
 </resources>
