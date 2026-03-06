@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_movies"
+        android:icon="@drawable/ic_movie"
+        android:title="Movies &amp; Shows" />
+
+    <item
+        android:id="@+id/nav_games"
+        android:icon="@drawable/ic_game"
+        android:title="Games" />
+</menu>

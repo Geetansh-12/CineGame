@@ -9,14 +9,13 @@ import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import com.example.cinegame.R
 import com.example.cinegamehub.models.TvShow
-
+import com.bumptech.glide.load.resource.drawable.DrawableTransitionOptions
 // ... imports ...
 
 class TvShowAdapter(
     private val shows: List<TvShow>,
     private val onItemClick: (TvShow) -> Unit
 ) : RecyclerView.Adapter<TvShowAdapter.ShowViewHolder>() {
-
     class ShowViewHolder(view: View) : RecyclerView.ViewHolder(view) {
         val imgPoster: ImageView = view.findViewById(R.id.imgPoster)
         val tvTitle: TextView = view.findViewById(R.id.tvTitle)
@@ -35,15 +34,25 @@ class TvShowAdapter(
         holder.tvTitle.text = show.name
         holder.tvRating.text = "${show.rating?.average ?: "N/A"}" // Just the number
 
-        // REMOVED summary line
-
+        // Load the image
         if (show.image != null) {
+            val safeImageUrl = show.image.mediumUrl.replace("http://", "https://")
+
             Glide.with(holder.itemView.context)
-                .load(show.image.mediumUrl)
+                .load(safeImageUrl)
+                .transition(DrawableTransitionOptions.withCrossFade(500)) // 500ms fade-in!
+                .placeholder(android.R.color.darker_gray)
                 .into(holder.imgPoster)
+        } else {
+            holder.imgPoster.setImageResource(android.R.color.darker_gray)
         }
 
-        holder.itemView.setOnClickListener { onItemClick(show) }
+        // ==========================================
+        // THE MISSING PIECE: THIS MAKES IT CLICKABLE
+        // ==========================================
+        holder.itemView.setOnClickListener {
+            onItemClick(show)
+        }
     }
 
     override fun getItemCount() = shows.size
