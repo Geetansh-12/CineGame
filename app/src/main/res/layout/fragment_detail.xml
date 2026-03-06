@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#121212"
+    android:background="?android:attr/colorBackground"
     android:fillViewport="true">
 
     <LinearLayout
@@ -29,7 +29,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Stranger Things"
-                android:textColor="#FFFFFF"
+                android:textColor="?android:attr/textColorPrimary"
                 android:textSize="28sp"
                 android:textStyle="bold" />
 
@@ -40,7 +40,8 @@
                 android:layout_marginTop="8dp"
                 android:text="Rating: 8.9"
                 android:textColor="#FFD700"
-                android:textSize="16sp" />
+                android:textSize="16sp"
+                android:textStyle="bold" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -56,7 +57,7 @@
                     android:layout_marginEnd="8dp"
                     android:backgroundTint="#D32F2F"
                     android:text="Watch Trailer"
-                    android:textColor="#FFFFFF" />
+                    android:textColor="@android:color/white" />
 
                 <Button
                     android:id="@+id/btnWatch"
@@ -66,7 +67,7 @@
                     android:layout_marginStart="8dp"
                     android:backgroundTint="#1976D2"
                     android:text="Watch Here"
-                    android:textColor="#FFFFFF" />
+                    android:textColor="@android:color/white" />
             </LinearLayout>
 
             <TextView
@@ -74,7 +75,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
                 android:text="Synopsis"
-                android:textColor="#B0BEC5"
+                android:textColor="?android:attr/textColorPrimary"
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
@@ -85,7 +86,7 @@
                 android:layout_marginTop="8dp"
                 android:lineSpacingExtra="4dp"
                 android:text="Full summary goes here..."
-                android:textColor="#E0E0E0"
+                android:textColor="?android:attr/textColorSecondary"
                 android:textSize="16sp" />
 
         </LinearLayout>
