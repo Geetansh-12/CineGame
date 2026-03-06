@@ -60,4 +60,6 @@ dependencies {
     implementation(libs.androidx.navigation.fragment.ktx)
     implementation("androidx.navigation:navigation-ui-ktx:2.9.6")
     implementation(libs.androidx.contentpager)
+    implementation(libs.androidx.junit.ktx)
+    testImplementation(kotlin("test"))
 }
